@@ -18,22 +18,25 @@ export const SkillText = () => {
       >
         <SparklesIcon className="text-[#b49bff] mr-[10px] h-5 w-5" />
         <h1 className="Welcome-text text-[13px]">
-          Think better with Next.js 14
+          Our Technology Stack
         </h1>
       </motion.div>
 
       <motion.div
         variants={slideInFromLeft(0.5)}
-        className="text-[30px] text-white font-medium mt-[10px] text-center mb-[15px]"
+        className="text-[30px] md:text-[40px] text-white font-medium mt-[10px] text-center mb-[15px]"
       >
-        Making apps with modern technologies.
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500">
+          Skills
+        </span>{" "}
+        That Drive Innovation
       </motion.div>
 
       <motion.div
         variants={slideInFromRight(0.5)}
-        className="cursive text-[20px] text-gray-200 mb-10 mt-[10px] text-center"
+        className="text-[16px] md:text-[20px] text-gray-400 mb-10 mt-[10px] text-center max-w-2xl px-4"
       >
-        Never miss a task, deadline or idea.
+        We leverage cutting-edge technologies to build powerful, scalable, and beautiful applications.
       </motion.div>
     </div>
   );

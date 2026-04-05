@@ -3,6 +3,7 @@
 import { SparklesIcon } from "@heroicons/react/24/solid";
 import { motion } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 
 import {
   slideInFromLeft,
@@ -24,20 +25,20 @@ export const HeroContent = () => {
         >
           <SparklesIcon className="text-[#b49bff] mr-[10px] h-5 w-5" />
           <h1 className="Welcome-text text-[13px]">
-            Fullstack Developer Portfolio
+            MIC College of Technology • AIML Branch
           </h1>
         </motion.div>
 
         <motion.div
           variants={slideInFromLeft(0.5)}
-          className="flex flex-col gap-6 mt-6 text-6xl text-bold text-white max-w-[600px] w-auto h-auto"
+          className="flex flex-col gap-6 mt-6 text-4xl md:text-6xl text-bold text-white max-w-[700px] w-auto h-auto"
         >
           <span>
-            Providing{" "}
+            AI-Powered{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500">
-              the best
+              Portfolio Website
             </span>{" "}
-            project experience.
+            for Freelancers
           </span>
         </motion.div>
 
@@ -45,25 +46,32 @@ export const HeroContent = () => {
           variants={slideInFromLeft(0.8)}
           className="text-lg text-gray-400 my-5 max-w-[600px]"
         >
-          I&apos;m a Full Stack Software Engineer with experience in Website,
-          Mobile, and Software development. Check out my projects and skills.
+          Enhancing Freelancing with Intelligent Web Solutions. Explore freelancers and their real-world projects powered by AI.
         </motion.p>
 
-        <motion.a
-          variants={slideInFromLeft(1)}
-          className="py-2 button-primary text-center text-white cursor-pointer rounded-lg max-w-[200px]"
-        >
-          Learn more
-        </motion.a>
+        <motion.div variants={slideInFromLeft(1)} className="flex gap-4 flex-wrap">
+          <Link
+            href="#about"
+            className="py-3 px-6 button-primary text-center text-white cursor-pointer rounded-lg inline-block"
+          >
+            Learn More
+          </Link>
+          <Link
+            href="#features"
+            className="py-3 px-6 border border-purple-500 text-center text-white cursor-pointer rounded-lg inline-block hover:bg-purple-500/20 transition-all"
+          >
+            View Features
+          </Link>
+        </motion.div>
       </div>
 
       <motion.div
         variants={slideInFromRight(0.8)}
-        className="w-full h-full flex justify-center items-center"
+        className="w-full h-full hidden md:flex justify-center items-center"
       >
         <Image
           src="/hero-bg.svg"
-          alt="work icons"
+          alt="floating effect"
           height={650}
           width={650}
           draggable={false}

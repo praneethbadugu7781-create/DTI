@@ -1,5 +1,6 @@
+"use client";
+
 import Image from "next/image";
-import Link from "next/link";
 
 type ProjectCardProps = {
   src: string;
@@ -14,12 +15,16 @@ export const ProjectCard = ({
   description,
   link,
 }: ProjectCardProps) => {
+  const handleClick = () => {
+    if (link) {
+      window.open(link, "_blank");
+    }
+  };
+
   return (
-    <Link
-      href={link}
-      target="_blank"
-      rel="noreferrer noopener"
-      className="relative overflow-hidden rounded-lg shadow-lg border border-[#2A0E61]"
+    <div
+      onClick={handleClick}
+      className={`relative overflow-hidden rounded-lg shadow-lg border border-[#2A0E61] ${link ? "cursor-pointer" : ""}`}
     >
       <Image
         src={src}
@@ -33,6 +38,6 @@ export const ProjectCard = ({
         <h1 className="text-2xl font-semibold text-white">{title}</h1>
         <p className="mt-2 text-gray-300">{description}</p>
       </div>
-    </Link>
+    </div>
   );
 };
